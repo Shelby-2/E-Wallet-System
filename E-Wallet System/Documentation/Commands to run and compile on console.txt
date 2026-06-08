@@ -1,0 +1,11 @@
+Compile UI-
+javac -d build\classes -cp "lib\sqlite-jdbc-3.53.1.0.jar" --module-path "D:\javafx21\javafx-sdk-21.0.11\lib" --add-modules javafx.controls src\EWalletFX.java
+
+Run UI-
+java -cp "build\classes;lib\sqlite-jdbc-3.53.1.0.jar" --module-path "D:\javafx21\javafx-sdk-21.0.11\lib" --add-modules javafx.controls EWalletFX
+
+Compile Mpesa API-
+javac -d build\classes -cp "lib\sqlite-jdbc-3.53.1.0.jar" src\MpesaMessageApiServer.java
+
+Run Mpesa API-
+java -cp "build\classes;lib\sqlite-jdbc-3.53.1.0.jar" MpesaMessageApiServer

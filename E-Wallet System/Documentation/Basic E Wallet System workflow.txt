@@ -1,0 +1,15 @@
+User creates account if has no account
+        |
+User logs in with the Email and password
+
+User gets to the personal wallet
+        |
+User can view account and statement
+        |
+User joins or creates group saving account
+        |
+System collects fixed savings monthly
+        |
+Money goes to group account
+        |
+For merry-go-round scheme, one member receives payout per round
