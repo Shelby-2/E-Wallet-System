@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run EWalletFX",
+            "request": "launch",
+            "mainClass": "EWalletFX",
+            "cwd": "D:\\Me\\Work\\Netrix Business Systems\\E-Wallet System",
+            "vmArgs": "--module-path \"D:\\javafx21\\javafx-sdk-21.0.11\\lib\" --add-modules javafx.controls",
+            "classPaths": [
+                "D:\\Me\\Work\\Netrix Business Systems\\E-Wallet System\\build\\classes",
+                "D:\\Me\\Work\\Netrix Business Systems\\E-Wallet System\\lib\\sqlite-jdbc-3.53.1.0.jar",
+                "D:\\Me\\Work\\Netrix Business Systems\\E-Wallet System\\lib\\sqlite-jdbc-3.53.1.0-natives-windows.jar"
+            ]
+        }
+    ]
+}
